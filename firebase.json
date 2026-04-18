@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "fastevergo",
+          "appId": "1:580111714111:android:1a1b60505c756c5746f58a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "fastevergo",
+          "configurations": {
+            "android": "1:580111714111:android:1a1b60505c756c5746f58a",
+            "ios": "1:580111714111:ios:8d35814b9053d7b246f58a",
+            "macos": "1:580111714111:ios:8d35814b9053d7b246f58a",
+            "web": "1:580111714111:web:16c729740c35f56b46f58a",
+            "windows": "1:580111714111:web:aef5d62e7aa288e146f58a"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
